@@ -1,0 +1,6 @@
+Component,Quantity,Unit Cost (INR),Total Cost (INR),Remarks
+ESP32 DevKit Development Board,1,432,432,Main microcontroller
+DHT22 Temperature and Humidity Sensor Module,1,100,100,Environmental sensor
+Breadboard,1,60,60,For circuit prototyping
+Jumper Wires,1,0,0,Used for sensor connections; negligible cost
+TOTAL,,,592,Total prototype component cost
